@@ -1,19 +1,3 @@
-Welcome to the [G87] EAI Asset Manager wiki!
-# What is this program?
-My first goal when I created this program was simple: manage EAI assets — basically just enable or disable them to prevent loading in the game, reducing RAM usage and speeding up load times.<br/>
-<br/>
-Then (I got a bit cocky) and started adding more features, like creating local copies of mod assets, editing JSON of local assets, and more.<br/>
-<br/>
-Now I’ve created this monster that lets the user do the following:<br/>
-* Enabling and disabling mods and custom assets
-* Creating local copies of PDX Mods assets
-* Editing local assets via a UI
-* Deleting local assets
-* Changing local asset categories
-* Performing bulk operations on local assets, such as setting UiPriority, Draw Order, and Decal Layer Mask
-* Retrieving information about mods and assets
-* Installing custom assets via a UI
-
 # Main Window
 <img width="900" alt="image" src="https://github.com/user-attachments/assets/898fd2db-411f-4a04-a13b-9f10528a319c" />
 1.- EAI MODE: Checking this will enable the EAI view style. All the same type assets will be merged, and also will merge all the categories.<br/>
