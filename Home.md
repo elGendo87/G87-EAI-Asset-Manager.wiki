@@ -3,7 +3,7 @@ Welcome to the G87-EAI-Asset-Manager wiki!
 Get help with the program here.
 
 # Main Window
-<img width="1268" height="713" alt="image" src="https://github.com/user-attachments/assets/898fd2db-411f-4a04-a13b-9f10528a319c" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/898fd2db-411f-4a04-a13b-9f10528a319c" />
 1.- EAI MODE: Checking this will enable the EAI view style. All the same type assets will be merged, and also will merge all the categories.<br/>
 2.- Subscribed Mods: Select a subscribed mod to manage it. Will load only the Asset Type and Category that have assets in them.<br/>
 3.- EAI Local Assets button: Will select Extra Assets Importer (Local Assets) for you in the Subscribed Mods list.<br/>
