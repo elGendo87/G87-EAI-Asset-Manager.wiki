@@ -13,7 +13,7 @@ Get help with the program here.
 7.- Item List: Will display all the assets of a given Asset Category. If there aren't any items, will be show empty.<br/>
 
 # Working with assets
-<img width="1265" height="713" alt="image" src="https://github.com/user-attachments/assets/45f6bb55-328a-4512-ad2d-19a24eba740c" />
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/45f6bb55-328a-4512-ad2d-19a24eba740c" />
 
 1.- When you right click in an asset, a context menu will pop up.<br/>
 2.- The context menu have different options depending if the asset is from a mod or a local asset.<br/>
